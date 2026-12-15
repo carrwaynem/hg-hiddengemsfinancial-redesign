@@ -12,6 +12,8 @@
     { "source": "/about-us", "destination": "/about.html", "permanent": true },
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/home-page", "destination": "/", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/book-an-appointment", "destination": "/strategy-session.html", "permanent": true },
     { "source": "/strategy", "destination": "/strategy-session.html", "permanent": true },
     { "source": "/guide", "destination": "/strategy-session.html", "permanent": true },
     { "source": "/get-my-cash-flow-accelerator-guide", "destination": "/strategy-session.html", "permanent": true },
