@@ -1515,6 +1515,28 @@ a.tag:hover {
   font-weight: 500;
   color: var(--gray);
 }
+.contact-form-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+  margin-bottom: 24px;
+}
+.contact-form-consent input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  accent-color: var(--cta);
+}
+.contact-form-consent label {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--gray);
+}
+.contact-form-consent label a {
+  color: var(--primary);
+}
 .contact-form input,
 .contact-form select,
 .contact-form textarea {

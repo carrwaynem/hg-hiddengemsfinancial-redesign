@@ -20,6 +20,7 @@
       phone: form.phone.value.trim(),
       reason: form.reason.value,
       message: form.message.value.trim(),
+      smsConsent: form.smsConsent.checked ? 'yes' : 'no',
       source: 'contact-page-form',
       page: window.location.pathname
     };
